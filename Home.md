@@ -1,6 +1,6 @@
 ## Daedalus Control
 
-Jeu de puzzle réalisé en 1 mois sous la supervision de deux intervenants du studio Virtuos Lyon.
+Jeu de puzzle réalisé sous Unity en 1 mois sous la supervision de deux intervenants du studio Virtuos Lyon.
 
 ![Daedalus](https://user-images.githubusercontent.com/35422389/226620098-a433ae3e-6267-43bd-9723-997156d7449d.gif)
 
@@ -28,7 +28,7 @@ Chargement de fichiers .off
 
 ![queen](https://user-images.githubusercontent.com/35422389/226600877-6eca6f03-68d1-437d-b260-cc23b45acb16.PNG)
 
-Triangulation de Delaunay
+Triangulation de Delaunay.
 
 ![Delaunay](https://user-images.githubusercontent.com/35422389/226601357-b332fb87-6094-4f6a-bb99-8022a99708a6.gif)
 
@@ -42,15 +42,15 @@ Texture générée : ![Cellules Exemple](https://user-images.githubusercontent.c
 
 ## Modélisation de terrains
 
-Génération de champs scalaires. Calcul de diverses propriétés (Gradient, Laplacien, pente, aire de drainage, ...)
+Génération de champs scalaires. Calcul de diverses propriétés (Gradient, Laplacien, pente, aire de drainage, ...).
 
 ![Terrain](https://user-images.githubusercontent.com/35422389/226611159-f0588267-ce18-4d44-b626-501e35b45535.PNG)
 
-Dijkstra minimisant la pente
+Dijkstra minimisant la pente.
 
 ![Dijkstra](https://user-images.githubusercontent.com/35422389/226611619-1f29619b-6d97-4a40-9a56-448902a11ec2.PNG)
 
-Érosion thermique
+Érosion thermique.
 
 ![Erosion](https://user-images.githubusercontent.com/35422389/226611344-9c0941ff-f80f-4436-aba3-23e8313f34c7.PNG)
 
