@@ -16,6 +16,10 @@ Animation par modèle physique d'un textile à l'aide d'un système masse-ressor
 
 ![Tissu](https://user-images.githubusercontent.com/35422389/226595302-8809f78d-06eb-4200-aeef-2620034c8123.gif)
 
+Cinématique inverse.
+
+![IK](https://user-images.githubusercontent.com/35422389/226698477-fd899e21-86f1-417e-ba17-87239b6090b6.gif)
+
 ## Modélisation géométrique
 
 Modélisation de diverses formes (sphère, tore, cylindre, capsule, cône, ...) à l’aide de Signed Distances Field. Ces primitives sont ensuite instanciées et assemblées entre elles dans un arbre hiérarchique pour former des formes plus complexes.
@@ -34,11 +38,25 @@ Triangulation de Delaunay.
 
 ## Génération de textures
 
-À partir d'un patch d'une image de base, génération d'une texture reproduisant les motifs de cette image.
+À partir d'un patch d'une image de base, génération d'une texture reproduisant les motifs de cette image (Matlab)
 
 Image de base : ![text0](https://user-images.githubusercontent.com/35422389/226606936-6e6c6f23-0c6e-4f31-8b2e-197e32e47dd5.png)
 
 Texture générée : ![Cellules Exemple](https://user-images.githubusercontent.com/35422389/226606990-8729791b-1f5e-45b3-a541-9e5f594a7527.PNG)
+
+## Analyse et traitement d'images
+
+Warp d'une image sur le côté d'un bus. (Matlab)
+
+![Bus](https://user-images.githubusercontent.com/35422389/226669269-b01b1fa8-4749-4835-8ed8-2c112796011b.PNG)
+
+Assemblage d'images. (OpenCV)
+ 
+![stitchedimageORB](https://user-images.githubusercontent.com/35422389/226666987-ac9f1508-0089-4b50-ba33-bed5fdca3d5f.jpg)
+
+Calcul des lignes épipolaires. (OpenCV)
+
+![Epipolar](https://user-images.githubusercontent.com/35422389/226670216-72bab4ad-fcf6-4bc2-833c-3be4834ea154.PNG)
 
 ## Modélisation de terrains
 
