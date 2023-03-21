@@ -18,7 +18,7 @@ Animation par modèle physique d'un textile à l'aide d'un système masse-ressor
 
 ## Modélisation géométrique
 
-Modélisation de diverses formes (sphère, tore, cylindre, capsule, cône, ...) à l’aide de Signed Distances Field. Ces primitives étaient ensuite instanciées et assemblées entre elles dans un arbre hiérarchique pour former une forme plus complexe.
+Modélisation de diverses formes (sphère, tore, cylindre, capsule, cône, ...) à l’aide de Signed Distances Field. Ces primitives sont ensuite instanciées et assemblées entre elles dans un arbre hiérarchique pour former des formes plus complexes.
 
 ![Cuphead](https://user-images.githubusercontent.com/35422389/226590841-b1f7229e-d91f-4cfd-95a7-9e86e4531ee1.PNG)
 
