@@ -17,17 +17,15 @@ Modélisation de diverses formes et opérations à l’aide de Signed Distances 
 ## Maillages et triangulation
 
 Chargement de fichiers .off
+
 ![queen](https://user-images.githubusercontent.com/35422389/226600877-6eca6f03-68d1-437d-b260-cc23b45acb16.PNG)
 
 Triangulation de Delaunay
+
 ![Delaunay](https://user-images.githubusercontent.com/35422389/226601357-b332fb87-6094-4f6a-bb99-8022a99708a6.gif)
 
 ## Génération de textures
 
 À partir d'un patch d'une image de base, génération d'une texture reproduisant les motifs de cette image.
-
-![text4](https://user-images.githubusercontent.com/35422389/226606507-64a4a9d1-e132-43f2-8cb7-acd8812f89ab.png)
-
- ![Patch](https://user-images.githubusercontent.com/35422389/226606448-71dab36e-5947-4d66-974d-2cac4fadf50e.PNG)
-
- ![Pommes Exemple](https://user-images.githubusercontent.com/35422389/226606424-ae418b7a-f55d-4780-811a-20227df4345b.PNG)
+![text0](https://user-images.githubusercontent.com/35422389/226606936-6e6c6f23-0c6e-4f31-8b2e-197e32e47dd5.png)
+![Cellules Exemple](https://user-images.githubusercontent.com/35422389/226606990-8729791b-1f5e-45b3-a541-9e5f594a7527.PNG)
