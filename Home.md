@@ -1,6 +1,6 @@
 ## Daedalus Control
 
-Jeu de puzzle réalisé sous Unity en 1 mois sous la supervision de deux intervenants du studio Virtuos Lyon.
+Jeu de puzzle réalisé sous Unity en 1 mois sous la supervision de deux intervenants du studio Virtuos Lyon. [Trailer](https://youtu.be/HS_HNZvq9fY)
 
 ![Daedalus](https://user-images.githubusercontent.com/35422389/226620098-a433ae3e-6267-43bd-9723-997156d7449d.gif)
 
@@ -74,9 +74,10 @@ Dijkstra minimisant la pente.
 
 ## Cartes graphique
 
-Shaders glsl. La source de lumière provient de la caméra.
+Shaders glsl. La source de lumière provient de la caméra. 
 
 ![Capture](https://user-images.githubusercontent.com/35422389/226622905-bdde4a31-23ad-4e9f-a88f-c6aabfc1bb2c.PNG)
+![BlinnPhong](https://user-images.githubusercontent.com/35422389/227509524-39ae1ddc-50d1-4ee6-9f84-2bcc7a1b9a3e.PNG)
 
 Configuration de vao et de leurs buffers pour optimiser l'affichage de plusieurs objets.
 
