@@ -6,7 +6,7 @@ Jeu de puzzle réalisé sous Unity en 1 mois sous la supervision de deux interve
 
 ## Data Logger
 
-Enregistrement des données spatiales d'un capteur à l'aide d'un Raspberry Pi.
+Enregistrement des données spatiales d'un capteur à l'aide d'un Raspberry Pi. (C++)
 
 ![DataLogger](https://user-images.githubusercontent.com/35422389/226603732-5d7f2c57-3c74-48f8-b53b-24eb9ee415e9.PNG)
 
