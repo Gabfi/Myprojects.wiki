@@ -12,27 +12,27 @@ Enregistrement des données spatiales d'un capteur à l'aide d'un Raspberry Pi. 
 
 ## Animation de textiles
 
-Animation par modèle physique d'un textile à l'aide d'un système masse-ressort.
+Animation par modèle physique d'un textile à l'aide d'un système masse-ressort. (C++)
 
 ![Tissu](https://user-images.githubusercontent.com/35422389/226595302-8809f78d-06eb-4200-aeef-2620034c8123.gif)
 
-Cinématique inverse.
+Cinématique inverse. (C#)
 
 ![IK](https://user-images.githubusercontent.com/35422389/226698477-fd899e21-86f1-417e-ba17-87239b6090b6.gif)
 
 ## Modélisation géométrique
 
-Modélisation de diverses formes (sphère, tore, cylindre, capsule, cône, ...) à l’aide de Signed Distances Field. Ces primitives sont ensuite instanciées et assemblées entre elles dans un arbre hiérarchique pour former des formes plus complexes.
+Modélisation de diverses formes (sphère, tore, cylindre, capsule, cône, ...) à l’aide de Signed Distances Field. Ces primitives sont ensuite instanciées et assemblées entre elles dans un arbre hiérarchique pour former des formes plus complexes. (C++)
 
 ![Cuphead](https://user-images.githubusercontent.com/35422389/226590841-b1f7229e-d91f-4cfd-95a7-9e86e4531ee1.PNG)
 
 ## Maillages et triangulation
 
-Chargement de fichiers .off
+Chargement de fichiers .off (C++)
 
 ![queen](https://user-images.githubusercontent.com/35422389/226600877-6eca6f03-68d1-437d-b260-cc23b45acb16.PNG)
 
-Triangulation de Delaunay.
+Triangulation de Delaunay. (C++)
 
 ![Delaunay](https://user-images.githubusercontent.com/35422389/226601357-b332fb87-6094-4f6a-bb99-8022a99708a6.gif)
 
@@ -60,21 +60,13 @@ Calcul des lignes épipolaires. (OpenCV)
 
 ## Modélisation de terrains
 
-Génération de champs scalaires. Calcul de diverses propriétés (Gradient, Laplacien, pente, aire de drainage, ...).
+Génération de champs scalaires. Calcul de diverses propriétés (Gradient, Laplacien, pente, aire de drainage, ...). Érosion thermique. (C++)
 
 ![Terrain](https://user-images.githubusercontent.com/35422389/226611159-f0588267-ce18-4d44-b626-501e35b45535.PNG)
 
-Dijkstra minimisant la pente.
-
-![Dijkstra](https://user-images.githubusercontent.com/35422389/226611619-1f29619b-6d97-4a40-9a56-448902a11ec2.PNG)
-
-Érosion thermique.
-
-![Erosion](https://user-images.githubusercontent.com/35422389/226611344-9c0941ff-f80f-4436-aba3-23e8313f34c7.PNG)
-
 ## Cartes graphique
 
-Shaders glsl. La source de lumière provient de la caméra. 
+Shaders glsl. La source de lumière provient de la caméra. (glsl, OpenGL)
 
 ![Capture](https://user-images.githubusercontent.com/35422389/226622905-bdde4a31-23ad-4e9f-a88f-c6aabfc1bb2c.PNG)
 ![BlinnPhong](https://user-images.githubusercontent.com/35422389/227509524-39ae1ddc-50d1-4ee6-9f84-2bcc7a1b9a3e.PNG)
