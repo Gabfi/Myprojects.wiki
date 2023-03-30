@@ -6,11 +6,11 @@ Jeu de puzzle réalisé sous Unity en 1 mois sous la supervision de deux interve
 
 ## Data Logger
 
-Enregistrement des données spatiales d'un capteur à l'aide d'un Raspberry Pi. (C++)
+Enregistrement temps réel des données spatiales d'un capteur. Système embarqué. (C++)
 
 ![DataLogger](https://user-images.githubusercontent.com/35422389/226603732-5d7f2c57-3c74-48f8-b53b-24eb9ee415e9.PNG)
 
-## Animation de textiles
+## Animation
 
 Animation par modèle physique d'un textile à l'aide d'un système masse-ressort. (C++)
 
@@ -42,7 +42,7 @@ Triangulation de Delaunay. (C++)
 
 Image de base : ![text0](https://user-images.githubusercontent.com/35422389/226606936-6e6c6f23-0c6e-4f31-8b2e-197e32e47dd5.png)
 
-Texture générée : ![Cellules Exemple](https://user-images.githubusercontent.com/35422389/226606990-8729791b-1f5e-45b3-a541-9e5f594a7527.PNG)
+Texture générée : ![Cellules Exemple](https://user-images.githubusercontent.com/35422389/228905348-85c27c5b-39d7-44a0-a986-884b06efa24f.png)
 
 ## Analyse et traitement d'images
 
