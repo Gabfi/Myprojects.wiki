@@ -67,6 +67,7 @@ Calcul des lignes épipolaires. (OpenCV)
 Génération de champs scalaires. Calcul de diverses propriétés (Gradient, Laplacien, pente, aire de drainage, ...). Érosion thermique. (C++)
 
 ![Terrain](https://user-images.githubusercontent.com/35422389/226611159-f0588267-ce18-4d44-b626-501e35b45535.PNG)
+![Erosion](https://user-images.githubusercontent.com/35422389/230607932-43fb498d-0b8c-424d-ac03-53f1c9478935.PNG)
 
 ## Cartes graphique
 
