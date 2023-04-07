@@ -18,7 +18,11 @@ Animation par modèle physique d'un textile à l'aide d'un système masse-ressor
 
 Cinématique inverse. (C#)
 
-![IK](https://user-images.githubusercontent.com/35422389/226698477-fd899e21-86f1-417e-ba17-87239b6090b6.gif)
+![IK](https://user-images.githubusercontent.com/35422389/230606914-ea9488f3-ff03-4ccf-9946-f9efea3a70fd.gif)
+
+Animation de personnages. (Unity)
+
+![AnimPerso](https://user-images.githubusercontent.com/35422389/230607009-977887f1-3e01-4845-9473-d541dc9dc55a.gif)
 
 ## Modélisation géométrique
 
