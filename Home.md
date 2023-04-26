@@ -32,11 +32,9 @@ Modélisation de diverses formes (sphère, tore, cylindre, capsule, cône, ...) 
 
 ## Maillages et triangulation
 
-Chargement de fichiers .off (C++)
+Codage de la structure d'un maillage triangulaire et d'algorithmes permettant de générer une triangulation de Delaunay.
 
 ![queen](https://user-images.githubusercontent.com/35422389/226600877-6eca6f03-68d1-437d-b260-cc23b45acb16.PNG)
-
-Triangulation de Delaunay. (C++)
 
 ![Delaunay](https://user-images.githubusercontent.com/35422389/226601357-b332fb87-6094-4f6a-bb99-8022a99708a6.gif)
 
